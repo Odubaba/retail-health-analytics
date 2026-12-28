@@ -1,10 +1,14 @@
-## Question: What sells, how are sales changing, who returns, and where can consumer health grow?
-
-## Finding: Sales were flat between half-years; vitamins and diet aids fell 14%.
-
-## Built with AI assistance
-
 # Retail and consumer health commercial performance
+
+**Question:** What sells, how are sales changing, who returns, and where can consumer health grow?
+
+**Finding:** Consumer health sales were broadly flat between half-years (+1.0%), while vitamins and diet aids fell 14%.
+
+![Sales change by segment, second half compared with first](outputs/fig3_growth.png)
+
+**[Read the management report](REPORT.md)**
+
+*Built with AI assistance.*
 
 Read `REPORT.md` for findings.
 
