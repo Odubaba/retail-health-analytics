@@ -10,8 +10,6 @@
 
 *Built with AI assistance.*
 
-Read `REPORT.md` for findings.
-
 ## Run
     pip install pandas numpy matplotlib pyreadr rdata
     python src/get_data.py
