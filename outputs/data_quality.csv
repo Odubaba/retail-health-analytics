@@ -1,0 +1,14 @@
+,value
+line items,1469307.0
+households,2469.0
+baskets,155848.0
+stores,457.0
+exact duplicate rows,0.0
+lines with zero or negative sales,11226.0
+lines with zero quantity,8869.0
+lines without category,7045.0
+total sales value,4596039.58
+fuel/coupon/misc sales excluded,405898.8
+share of all units on fuel/coupon/misc lines,0.9876
+merchandise sales analysed,4180028.04
+consumer health sales,283634.26
