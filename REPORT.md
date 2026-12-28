@@ -1,7 +1,7 @@
 # Consumer health commercial performance: management report
 
 ## The answer in brief
-Consumer health sales were **stable**: $141.1k in the first 26 weeks (H1), $142.5k in the second (H2), +1.0% (95% interval −3.8% to +6.5%). The data cannot distinguish this from no change. One segment fell: **vitamins and diet aids, −13.8%** (−26.2% to −1.3%), mainly diet-control products. We found **no large, proven growth opportunity**. We recommend one diagnosis and one controlled test before spending on promotion.
+Consumer health sales showed no clear change: $141.1k in the first 26 weeks (H1), $142.5k in the second (H2), +1.0% (95% interval −3.8% to +6.5%). One segment fell: **vitamins and diet aids, −13.8%** (−26.2% to −1.3%), mainly diet-control products. We found **no large, proven growth opportunity**. We recommend one diagnosis and one controlled test before spending on promotion.
 
 ## Scope
 A panel of 2,469 frequent-shopper households at one US retailer over one year. Consumer health is $283.6k, 6.8% of the $4.18M merchandise sales analysed. Results describe this panel, not the retailer's total sales or all shoppers.
